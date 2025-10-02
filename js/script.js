@@ -29,6 +29,25 @@ const pokemones = [
     hp_total: 44,
     evolucion: false,
   },
+   {
+    nombre: "Greninja",
+    nivel: 5,
+    tipo: ["Agua", "Siniestro"],
+    foto: "",
+    hp: 44,
+    hp_total: 44,
+    evolucion: false,
+  },
+  {
+    nombre: "Gengar",
+    nivel: 5,
+    tipo: ["Fantasma", "Veneno"],
+    foto: "",
+    hp: 44,
+    hp_total: 44,
+    evolucion: false,
+  }
+   
 ];
 
 // Función para mostrar el array completo y la lista de nombres en la consola
