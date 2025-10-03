@@ -38,6 +38,15 @@ const pokemones = [
     hp_total: 60,
     evolucion: false,
   },
+  {
+    nombre: "Lucario",
+    nivel: 10,
+    tipo: ["volador", "Veneno"],
+    foto: "",
+    hp: 50,
+    hp_total: 60,
+    evolucion: false,
+  },
 ];
 
 // Función para mostrar el array completo y la lista de nombres en la consola
